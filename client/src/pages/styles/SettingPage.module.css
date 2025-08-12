@@ -1,0 +1,17 @@
+.container {
+  max-width: 24rem; /* Equivalent to max-w-sm in Tailwind */
+  margin: 2rem auto;
+  padding: 1.5rem;
+  background-color: #ffffff;
+  border-radius: 0.5rem;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+.heading {
+  margin-bottom: 0.5rem; /* Equivalent to mb-2 in Tailwind */
+}
+
+.reminderMessage {
+  margin-top: 1rem; /* Equivalent to mt-4 in Tailwind */
+  color: #16a34a;   /* Equivalent to text-green-600 in Tailwind */
+}

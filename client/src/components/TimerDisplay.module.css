@@ -1,0 +1,36 @@
+.container {
+  text-align: center;
+}
+
+.timeDisplay {
+  font-size: 2.25rem; /* Tailwind's text-4xl */
+  font-family: monospace; /* font-mono */
+  margin-bottom: 1rem; /* mb-4 */
+}
+
+.buttonGroup {
+  display: inline-flex;
+  gap: 0.5rem; /* Tailwind's space-x-2 */
+}
+
+.button {
+  padding: 0.5rem 1rem; /* py-2 px-4 */
+  color: white;
+  border: none;
+  border-radius: 0.375rem; /* rounded */
+  cursor: pointer;
+  font-size: 1rem;
+}
+
+/* Color-specific buttons */
+.start {
+  background-color: #22c55e; /* bg-green-500 */
+}
+
+.pause {
+  background-color: #eab308; /* bg-yellow-500 */
+}
+
+.reset {
+  background-color: #ef4444; /* bg-red-500 */
+}

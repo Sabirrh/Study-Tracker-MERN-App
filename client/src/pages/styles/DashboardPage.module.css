@@ -1,0 +1,29 @@
+/* DashboardPage.module.css */
+
+.container {
+  padding: 1rem;
+}
+
+.header {
+  font-size: 2rem;
+  font-weight: bold;
+  margin-bottom: 1rem;
+}
+
+.goalCard {
+  margin-bottom: 2rem;
+}
+
+.progressSection {
+  margin-top: 1.5rem;
+}
+
+.progressTitle {
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+  font-size: 1.125rem;
+}
+
+.chartWrapper {
+  /* Add chart container-specific styles here if needed */
+}

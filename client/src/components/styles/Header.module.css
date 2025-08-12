@@ -1,0 +1,6 @@
+.title {
+  font-size: 1.5rem; /* Equivalent to Tailwind's text-2xl */
+  font-weight: 600;   /* Equivalent to Tailwind's font-semibold */
+  margin-bottom: 1rem; /* Equivalent to Tailwind's mb-4 */
+  color: #111827;      /* Tailwind's gray-900 for better readability */
+}
