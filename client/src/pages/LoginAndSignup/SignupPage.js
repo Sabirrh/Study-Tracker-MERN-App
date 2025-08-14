@@ -35,16 +35,7 @@ export default function SignupPage() {
       });
 
       const data = await res.json();
-      // let data;
-      // try {
-      //   data = await res.json();
-      // } catch (jsonError) {
-      //   console.error("Invalid JSON returned:", jsonError);
-      //   throw new Error("Invalid server response");
-      // }
-
       if (res.ok) {
-        // login(data.user);
         login(data.token, data.user);
         alert("Signup successful");
         navigate("/login");

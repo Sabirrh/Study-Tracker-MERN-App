@@ -6,7 +6,6 @@ import TimerPage from "./pages/TimerPage";
 import GoalsPage from "./pages/GoalsPage";
 import ProgressPage from "./pages/ProgressPage";
 import SettingsPage from "./pages/SettingPage";
-// import PrivateRoute from "./components/PrivateRoute";
 import { AuthProvider } from "./context/AuthContext";
 import ProtectedLayout from "./components/routes/ProtectedLayout"; // New
 import Navbar from "./components/screens/Navbar"; // New
